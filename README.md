@@ -138,7 +138,7 @@
       <b>荣誉证书 1</b><br/>CertificateOfHonor
     </td>
     <td align="center" width="33%">
-      <img src="./assets/certs/CertificateOfHonor_2.jpg" width="300" alt="荣誉证书2" /><br/>
+      <img src="./assets/certs/CertificateOfHonor_2.jpeg" width="300" alt="荣誉证书2" /><br/>
       <b>荣誉证书 2</b><br/>CertificateOfHonor
     </td>
   </tr>
