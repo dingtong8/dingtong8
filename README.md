@@ -93,7 +93,7 @@
     </td>
     <td align="center" width="33%">
       <img src="./assets/certs/LinuxArchitect.jpg" width="300" alt="Linux" /><br/>
-      <b>Linux Architect</b><br/>老男孩教育 (UpLooking)
+      <b>Linux Architect</b><br/> (UpLooking)
     </td>
     <td align="center" width="33%">
       <img src="./assets/certs/watcha_FDE.jpg" width="300" alt="FDE" /><br/>
