@@ -81,6 +81,32 @@
 
 ---
 
+## 📚 个人知识库与学习图谱 (Knowledge Graph)
+
+> **📌 注**：以下为本人利用 CherryTree 持续构建的本地化知识体系 (习惯性的本地记录)。涵盖底层 IT 架构、AI 落地实战与垂直行业 Know-how，这也是我能够快速将大模型技术与复杂业务场景结合的核心底气。
+
+### 🔬 垂直领域 AI 落地与行业知识
+作为大模型工程师，我不仅懂算法，更懂业务数据的价值：
+*   **法律 AI 语料库**：整理 500 份诉讼文书（破产/起诉/上诉/仲裁）、70种各类合同合集及《签约全链条100项高危风险清单》，用于探索大模型在法律文档解析、合同起草与风险审查中的应用。
+*   **财务与业财一体化**：深入研究用友、金蝶、招行 CBS、薪福通及大成衡财税体系，沉淀了企业研发费管控、降本增效、业财合规等业务知识，为构建业财垂直领域 RAG 系统提供数据支撑。
+*   **商业与企业管理**：具备 B2B 销售框架、企业股权激励与分配、阿米巴经营等管理知识储备，拥有从技术到商业落地的全局视角。
+
+### ⚙️ 底层架构与 AI Infra 沉淀
+扎实的底层工程能力是大模型高效部署与推理的保障：
+*   **数据库与缓存深度调优**：MySQL 全面优化图谱（涵盖硬件/OS/IO/并发控制参数调优）、Redis 高可用、MongoDB 及 ClickHouse 等时序/分析型数据库探索。
+*   **可观测性与监控体系**：基于 ELK (Elasticsearch/Logstash/Kibana)、Prometheus + Grafana、Zabbix 构建全链路性能压测与日志监控方案。
+*   **云原生与 DevOps 自动化**：K8s (CKA认证)、Ansible、PXE、Jenkins 及 GitLab 自动化部署体系；运维安全与渗透测试（Fail2ban、防火墙、入侵检测）。
+*   **Linux 系统与网络底座**：深入内核参数调优、TCP/IP 协议栈、LVM 磁盘管理及 Shell 高级编程（awk/sed/正则）。
+
+<div align="center">
+  <!-- 请将下面的图片路径替换为你实际上传的截图路径 -->
+  <img src="./assets/notes/note_mysql.png" width="32%" alt="MySQL 优化图谱" />
+  <img src="./assets/notes/note_law_ai.png" width="32%" alt="法务 AI 知识库" />
+  <img src="./assets/notes/note_elk.png" width="32%" alt="ELK 监控体系" />
+</div>
+
+---
+
 ## 🏅 认证与荣誉墙 (Certifications)
 
 > 持续学习，保持热爱。以下为部分核心认证与荣誉（排名不分先后）。
