@@ -3,6 +3,10 @@
 **Python & LLM Engineer | NLP & Deep Learning**
 专注于大模型应用落地、RAG 架构与 Agent 智能体开发。具备从前端、后端到模型微调、云端部署的全栈工程能力。保持极客精神，持续输出高质量开源代码与 AI 算法实战记录，**个人沉淀项目 70+**。
 
+### 🎓 教育背景 (Education)
+*   **湖北工业大学** | 计算机技术
+*   **中南财经政法大学** | 工商管理 (复合学科背景，兼具技术深度与商业思维)
+
 ### 🛠 技术栈与工具 (Tech Stack)
 
 <p align="left">
@@ -24,52 +28,11 @@
 
 ---
 
-## 🏅 认证与荣誉墙 (Certifications)
-
-<table border="0">
-  <tr>
-    <td align="center" width="33%">
-      <img src="【这里是Agent Engineer图片链接】" width="300" alt="Agent Engineer" /><br/>
-      <b>Agent Engineer</b><br/>ModelScope & Datawhale
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是NLP训练营图片链接】" width="300" alt="NLP" /><br/>
-      <b>自然语言处理训练营</b><br/>清华学堂在线 (刘知远教授)
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是深度学习训练营图片链接】" width="300" alt="DL" /><br/>
-      <b>深度学习训练营</b><br/>清华学堂在线 (胡晓林教授)
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="【这里是算法训练营图片链接】" width="300" alt="Algorithm" /><br/>
-      <b>算法训练营</b><br/>清华学堂在线 (邓俊辉教授)
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是机器学习训练营图片链接】" width="300" alt="ML" /><br/>
-      <b>机器学习训练营</b><br/>清华学堂在线 (张敏教授)
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是Linux Architect图片链接】" width="300" alt="Linux" /><br/>
-      <b>Linux Architect</b><br/>老男孩教育 (UpLooking)
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="【这里是驭风计划NLP图片链接】" width="300" alt="驭风计划" /><br/>
-      <b>驭风计划：AI青年人才</b><br/>学堂在线 (NLP方向)
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是观瑭FDE图片链接】" width="300" alt="FDE" /><br/>
-      <b>FDE 共学营结业</b><br/>观瑭 WATCHA
-    </td>
-    <td align="center" width="33%">
-      <img src="【这里是得到APP证书图片链接】" width="300" alt="得到" /><br/>
-      <b>通识与终身学习</b><br/>得到 App 课程结业
-    </td>
-  </tr>
-</table>
+## 📈 GitHub 动态 (GitHub Stats)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dingtong8&show_icons=true&theme=radical&hide_title=true&count_private=true" alt="dingtong8's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dingtong8&layout=compact&theme=radical&hide_title=true&hide=html,css" alt="Top Langs" />
+</p>
 
 ---
 
@@ -126,6 +89,70 @@
 
 ---
 
+## 🏅 认证与荣誉墙 (Certifications)
+
+> 持续学习，保持热爱。以下为部分核心认证与荣誉（排名不分先后）。
+
+<table border="0">
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Datawhale_AgentEngineer.jpg" width="300" alt="Agent Engineer" /><br/>
+      <b>Agent Engineer</b><br/>ModelScope & Datawhale
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/LinuxArchitect.jpg" width="300" alt="Linux" /><br/>
+      <b>Linux Architect</b><br/>老男孩教育 (UpLooking)
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/watcha_FDE.jpg" width="300" alt="FDE" /><br/>
+      <b>FDE 共学营结业</b><br/>观瑭 WATCHA
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Tsinghua_XueTang_NLP.jpg" width="300" alt="NLP" /><br/>
+      <b>自然语言处理训练营</b><br/>清华学堂在线 (刘知远教授)
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Tsinghua_XueTang_DL.jpg" width="300" alt="DL" /><br/>
+      <b>深度学习训练营</b><br/>清华学堂在线 (胡晓林教授)
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Tsinghua_XueTang_Algo.jpg" width="300" alt="Algorithm" /><br/>
+      <b>算法训练营</b><br/>清华学堂在线 (邓俊辉教授)
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Tsinghua_XueTang_ML.jpg" width="300" alt="ML" /><br/>
+      <b>机器学习训练营</b><br/>清华学堂在线 (张敏教授)
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/Tsinghua_XueTang_Wind_Contr...jpg" width="300" alt="驭风计划" /><br/>
+      <b>驭风计划：AI青年人才</b><br/>学堂在线 (NLP方向)
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/WeLoveLuojia.jpg" width="300" alt="捐赠证书" /><br/>
+      <b>社会公益与回馈</b><br/>武汉大学教育发展基金会
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/DeDao_XiangShuai.jpg" width="300" alt="得到金融学" /><br/>
+      <b>香帅的北大金融学课</b><br/>得到 App
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/DeDao_WuJun.jpg" width="300" alt="硅谷来信" /><br/>
+      <b>吴军 · 硅谷来信</b><br/>得到 App
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/DeDao_ZhangXiaoWen.jpg" width="300" alt="恋爱指南" /><br/>
+      <b>张晓文·六大人格恋爱指南</b><br/>得到 App
+    </td>
+  </tr>
+</table>
+
+---
 <p align="center">
   <i>"保持对技术的热爱，用 AI 探索更多可能。"</i>
 </p>
