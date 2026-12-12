@@ -28,14 +28,6 @@
 
 ---
 
-## 📈 GitHub 动态 (GitHub Stats)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dingtong8&show_icons=true&theme=radical&hide_title=true&count_private=true" alt="dingtong8's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dingtong8&layout=compact&theme=radical&hide_title=true&hide=html,css" alt="Top Langs" />
-</p>
-
----
-
 ## 💻 项目全景图 (Project Overview)
 
 > **📌 注**：以下为本人日常技术沉淀、论文复现与全栈实战项目（部分已开源，点击名称可跳转）。
@@ -128,12 +120,26 @@
       <b>机器学习训练营</b><br/>清华学堂在线 (张敏教授)
     </td>
     <td align="center" width="33%">
-      <img src="./assets/certs/Tsinghua_XueTang_Wind_Contr...jpg" width="300" alt="驭风计划" /><br/>
+      <img src="./assets/certs/Tsinghua%20XueTang_Wind_Control_Plan_NLP.jpg" width="300" alt="驭风计划" /><br/>
       <b>驭风计划：AI青年人才</b><br/>学堂在线 (NLP方向)
     </td>
     <td align="center" width="33%">
+      <img src="./assets/certs/AI_LLM_PM.jpg" width="300" alt="AI_LLM_PM" /><br/>
+      <b>大模型学习与实践</b><br/>AI_LLM_PM
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <img src="./assets/certs/WeLoveLuojia.jpg" width="300" alt="捐赠证书" /><br/>
       <b>社会公益与回馈</b><br/>武汉大学教育发展基金会
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/CertificateOfHonor_1.jpg" width="300" alt="荣誉证书1" /><br/>
+      <b>荣誉证书 1</b><br/>CertificateOfHonor
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/CertificateOfHonor_2.jpg" width="300" alt="荣誉证书2" /><br/>
+      <b>荣誉证书 2</b><br/>CertificateOfHonor
     </td>
   </tr>
   <tr>
