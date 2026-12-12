@@ -101,76 +101,78 @@
 
 ### 🖼️ 知识图谱与笔记全景 (14 张核心截图展示)
 
+### 🖼️ 知识图谱与笔记全景 (14 张核心截图展示)
+
 <div align="center">
   <table border="0">
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/文件权限管理.png" alt="Linux 权限" /><br/>
+        <img src="./assets/notes/01_linux_base.png" alt="Linux 基础" /><br/>
         <b>Linux 基础与文件权限管理</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/进程管理.png" alt="Linux 进程" /><br/>
-        <b>Linux 进程管理与系统内核</b>
+        <img src="./assets/notes/02_DB_base.png" alt="数据库基础" /><br/>
+        <b>数据库基础与 Linux 进程管理</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/Mysql权限.png" alt="MySQL 权限" /><br/>
-        <b>MySQL 安全与角色权限管理</b>
+        <img src="./assets/notes/03_DB_web.png" alt="MySQL 权限" /><br/>
+        <b>MySQL 安全与 Web 服务权限</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/Mysql优化.png" alt="MySQL 优化" /><br/>
-        <b>MySQL8 架构与性能深度优化</b>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="./assets/notes/阿里云监控方案.png" alt="监控体系" /><br/>
-        <b>阿里云全链路监控方案与痛点解决</b>
-      </td>
-      <td align="center" width="50%">
-        <img src="./assets/notes/集群简介.png" alt="集群架构" /><br/>
-        <b>HA / LB / HPC 高可用集群架构</b>
+        <img src="./assets/notes/04_Monitor_BigData.png" alt="监控与大数据" /><br/>
+        <b>阿里云全链路监控与大数据架构</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/Linux系统调优.png" alt="系统调优" /><br/>
-        <b>Linux 系统与全链路性能调优</b>
+        <img src="./assets/notes/05_git_cluster.png" alt="集群架构" /><br/>
+        <b>Git 版本控制与 HA/LB/HPC 集群</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/服务安全.png" alt="网络安全" /><br/>
-        <b>服务安全、渗透测试与防火墙</b>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="./assets/notes/瀑布式开发.png" alt="DevOps" /><br/>
-        <b>DevOps 自动化运维与敏捷开发</b>
-      </td>
-      <td align="center" width="50%">
-        <img src="./assets/notes/前端.png" alt="前端基础" /><br/>
-        <b>Web 前端基础与 HTML/CSS 规范</b>
+        <img src="./assets/notes/06_Tuning_StressTest_Security.png" alt="调优与安全" /><br/>
+        <b>系统调优、全链路压测与安全防护</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/法务.png" alt="法务 AI" /><br/>
-        <b>法务 AI 语料与合同起草实战</b>
+        <img src="./assets/notes/07_Container_developmentMode.png" alt="容器化" /><br/>
+        <b>容器化开发模式与 DevOps 自动化</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/财务.png" alt="财务系统" /><br/>
-        <b>大成衡业财一体化与企业财务内控</b>
+        <img src="./assets/notes/08_PM_BaseOPS.png" alt="项目管理" /><br/>
+        <b>项目管理与基础运维体系沉淀</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/股权架构设计.png" alt="股权架构" /><br/>
-        <b>企业股权架构设计与最优方案</b>
+        <img src="./assets/notes/09_Finance_1.png" alt="财务基础" /><br/>
+        <b>业财一体化与企业财务系统</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/B2B销售.png" alt="商业分析" /><br/>
-        <b>B2B 销售框架与商业数据分析</b>
+        <img src="./assets/notes/10_System_Tools.png" alt="系统工具" /><br/>
+        <b>系统工具、自动化脚本与桌面运维</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/11_Frontend_Backend_SEO.png" alt="前后端" /><br/>
+        <b>前后端开发基础与 SEO 网络技术</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/12_LegalAffairs_DataAnalysis.png" alt="法务 AI" /><br/>
+        <b>法务 AI 语料库与商业数据分析</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/13_Manage_Medicine_Equity.png" alt="企业管理" /><br/>
+        <b>企业管理、医疗信息化与股权架构</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/14_Finance_2.png" alt="财税实战" /><br/>
+        <b>企业财税规划与股权实战进阶</b>
       </td>
     </tr>
   </table>
