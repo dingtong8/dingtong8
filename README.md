@@ -24,14 +24,6 @@
 
 ---
 
-## 📈 GitHub 动态 (GitHub Stats)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dingtong8&show_icons=true&theme=radical&hide_title=true&count_private=true" alt="dingtong8's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dingtong8&layout=compact&theme=radical&hide_title=true&hide=html,css" alt="Top Langs" />
-</p>
-
----
-
 ## 🏅 认证与荣誉墙 (Certifications)
 
 <table border="0">
