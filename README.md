@@ -87,22 +87,93 @@
 
 ### 🔬 垂直领域 AI 落地与行业知识
 作为大模型工程师，我不仅懂算法，更懂业务数据的价值：
-*   **法律 AI 语料库**：整理 500 份诉讼文书（破产/起诉/上诉/仲裁）、70种各类合同合集及《签约全链条100项高危风险清单》，用于探索大模型在法律文档解析、合同起草与风险审查中的应用。
-*   **财务与业财一体化**：深入研究用友、金蝶、招行 CBS、薪福通及大成衡财税体系，沉淀了企业研发费管控、降本增效、业财合规等业务知识，为构建业财垂直领域 RAG 系统提供数据支撑。
-*   **商业与企业管理**：具备 B2B 销售框架、企业股权激励与分配、阿米巴经营等管理知识储备，拥有从技术到商业落地的全局视角。
+*   **法律 AI 语料库**：整理 500 份诉讼文书、70种各类合同合集及《签约全链条100项高危风险清单》，用于探索大模型在法律文档解析、合同起草与风险审查中的应用。
+*   **财务与业财一体化**：深入研究用友、金蝶、招行 CBS、大成衡财税体系及股权架构设计，沉淀企业研发费管控、业财合规等业务知识，为构建业财 RAG 系统提供高质量语料。
+*   **企业信息化与管理**：熟悉蓝凌 OA、B2B 销售框架、阿米巴经营及商业数据分析，拥有从技术到商业落地的全局视角。
 
 ### ⚙️ 底层架构与 AI Infra 沉淀
-扎实的底层工程能力是大模型高效部署与推理的保障：
-*   **数据库与缓存深度调优**：MySQL 全面优化图谱（涵盖硬件/OS/IO/并发控制参数调优）、Redis 高可用、MongoDB 及 ClickHouse 等时序/分析型数据库探索。
-*   **可观测性与监控体系**：基于 ELK (Elasticsearch/Logstash/Kibana)、Prometheus + Grafana、Zabbix 构建全链路性能压测与日志监控方案。
-*   **云原生与 DevOps 自动化**：K8s (CKA认证)、Ansible、PXE、Jenkins 及 GitLab 自动化部署体系；运维安全与渗透测试（Fail2ban、防火墙、入侵检测）。
-*   **Linux 系统与网络底座**：深入内核参数调优、TCP/IP 协议栈、LVM 磁盘管理及 Shell 高级编程（awk/sed/正则）。
+扎实的底层工程能力是大模型高效部署与推理（AI Infra）的保障：
+*   **系统底座与性能调优**：深入 Linux 内核参数调优、网络协议栈；深入 MySQL 全面优化、Redis 高可用及 MongoDB 等。
+*   **高可用架构与云原生**：基于 HA/LB/HPC 集群架构设计；精通 K8s (CKA)、Docker、Ansible 自动化部署体系。
+*   **可观测性与安全防护**：基于 ELK、Prometheus + Grafana、Zabbix 构建全链路监控方案；涵盖服务安全、渗透测试及企业防火墙部署。
+
+---
+
+### 🖼️ 知识图谱与笔记全景 (14 张核心截图展示)
 
 <div align="center">
-  <!-- 请将下面的图片路径替换为你实际上传的截图路径 -->
-  <img src="./assets/notes/note_mysql.png" width="32%" alt="MySQL 优化图谱" />
-  <img src="./assets/notes/note_law_ai.png" width="32%" alt="法务 AI 知识库" />
-  <img src="./assets/notes/note_elk.png" width="32%" alt="ELK 监控体系" />
+  <table border="0">
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/文件权限管理.png" alt="Linux 权限" /><br/>
+        <b>Linux 基础与文件权限管理</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/进程管理.png" alt="Linux 进程" /><br/>
+        <b>Linux 进程管理与系统内核</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/Mysql权限.png" alt="MySQL 权限" /><br/>
+        <b>MySQL 安全与角色权限管理</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/Mysql优化.png" alt="MySQL 优化" /><br/>
+        <b>MySQL8 架构与性能深度优化</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/阿里云监控方案.png" alt="监控体系" /><br/>
+        <b>阿里云全链路监控方案与痛点解决</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/集群简介.png" alt="集群架构" /><br/>
+        <b>HA / LB / HPC 高可用集群架构</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/Linux系统调优.png" alt="系统调优" /><br/>
+        <b>Linux 系统与全链路性能调优</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/服务安全.png" alt="网络安全" /><br/>
+        <b>服务安全、渗透测试与防火墙</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/瀑布式开发.png" alt="DevOps" /><br/>
+        <b>DevOps 自动化运维与敏捷开发</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/前端.png" alt="前端基础" /><br/>
+        <b>Web 前端基础与 HTML/CSS 规范</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/法务.png" alt="法务 AI" /><br/>
+        <b>法务 AI 语料与合同起草实战</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/财务.png" alt="财务系统" /><br/>
+        <b>大成衡业财一体化与企业财务内控</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/notes/股权架构设计.png" alt="股权架构" /><br/>
+        <b>企业股权架构设计与最优方案</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/notes/B2B销售.png" alt="商业分析" /><br/>
+        <b>B2B 销售框架与商业数据分析</b>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
