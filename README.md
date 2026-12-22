@@ -253,6 +253,12 @@
       <b>张晓文·六大人格恋爱指南</b><br/>得到 App
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/deepagents_certificate.png" width="300" alt="DeepAgents Certificate" /><br/>
+      <b>DeepAgents 认证证书</b><br/>Datawhale
+    </td>
+  </tr>
 </table>
 
 ---
