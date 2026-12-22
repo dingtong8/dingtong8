@@ -259,6 +259,12 @@
       <b>DeepAgents 认证证书</b><br/>Datawhale
     </td>
   </tr>
+    <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/OPC-Skills-WinterCampPhase-1.png" width="300" alt="OPC-Skills" /><br/>
+      <b>OPC技能挑战赛-冬令营1期</b><br/>Datawhale
+    </td>
+  </tr>
 </table>
 
 ---
