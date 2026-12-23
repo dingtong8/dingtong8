@@ -262,6 +262,10 @@
       <img src="./assets/certs/OPC-Skills-WinterCampPhase-1.png" width="300" alt="OPC-Skills" /><br/>
       <b>OPC技能挑战赛-冬令营1期</b><br/>Datawhale
     </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/AI-Everyone-Skills-WinterCampPhase-1.png" width="300" alt="OPC-Skills" /><br/>
+      <b>AI全民出道赛-冬令营1期</b><br/>Datawhale
+    </td>
   </tr>
 </table>
 
