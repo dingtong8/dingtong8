@@ -190,11 +190,11 @@
     </td>
     <td align="center" width="33%">
       <img src="./assets/certs/LinuxArchitect.jpg" width="300" alt="Linux" /><br/>
-      <b>Linux Architect</b><br/> (UpLooking)
+      <b>Linux Architect</b><br/> Linux
     </td>
     <td align="center" width="33%">
       <img src="./assets/certs/watcha_FDE.jpg" width="300" alt="FDE" /><br/>
-      <b>FDE 共学营结业</b><br/>观瑭 WATCHA
+      <b>FDE 共学营结业</b><br/>观猹 WATCHA
     </td>
   </tr>
   <tr>
