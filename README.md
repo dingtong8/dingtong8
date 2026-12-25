@@ -267,6 +267,26 @@
       <b>AI全民出道赛-冬令营1期</b><br/>Datawhale
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/mdgd2015.jpg" width="300" alt="DeepAgents Certificate" /><br/>
+      <b>MDGD-1</b><br/>摩登格达
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/mdgd2016.jpg" width="300" alt="DeepAgents Certificate" /><br/>
+      <b>MDGD-2</b><br/>摩登格达
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/certs/RED2018.jpg" width="300" alt="DeepAgents Certificate" /><br/>
+      <b>RED2018</b><br/>小红书
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/certs/dyclub2021.jpg" width="300" alt="DeepAgents Certificate" /><br/>
+      <b>dyclub2021</b><br/>镝数据
+    </td>
+  </tr>
 </table>
 
 ---
