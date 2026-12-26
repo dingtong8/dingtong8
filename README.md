@@ -28,10 +28,10 @@
 
 ## 🎓 教育背景 (Education)
 
-| 院校 | 专业 | 说明 |
-| :---: | :---: | :---: |
-| **湖北工业大学** | 计算机技术 | 计算机工程能力 |
-| **中南财经政法大学** | 工商管理 | 复合学科背景，兼具技术深度与商业思维 |
+|            院校            |    专业    |                 说明                 |
+| :------------------------: | :--------: | :----------------------------------: |
+|   **湖北工业大学**   | 计算机技术 |            计算机工程能力            |
+| **中南财经政法大学** |  工商管理  | 复合学科背景，兼具技术深度与商业思维 |
 
 ## 🛠 技术栈与工具 (Tech Stack)
 
@@ -44,6 +44,15 @@
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+**🧪 Agent RL / 实验管理**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTRIO-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SwanLab-0EA5E9?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic_RL-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Experiment_Tracking-4F46E5?style=for-the-badge" />
 </p>
 
 **⚙️ 后端 / 数据库**
@@ -94,16 +103,18 @@
 
 > **📌 说明**：以下信息基于 GitHub API 核实（2026-12-26），共 **77** 个仓库：私有 68 个、公开 9 个，含 Fork 2 个、空仓库 7 个、归档 0 个。核心项目直接展示，部分项目通过折叠面板展示，确保全部仓库收录且不重复。
 >
-> **🏷 标签说明**：`[Public]` 公开仓库 · `[Private]` 私有仓库，需授权访问 · `[Fork]` 派生仓库 · `[空仓库]` 无代码内容 · `[文档]` 仅文档/说明仓库。全部条目均对应真实 GitHub 仓库，无 `[Local]` 本地项目。
+> **🏷 标签说明**：`[Public]` 公开仓库 · `[Private]` 私有仓库，需授权访问 · `[Fork]` 派生仓库 · `[空仓库]` 无代码内容 · `[文档]` 仅文档/说明仓库。全部条目均对应 GitHub 仓库，无 `[Local]` 本地项目。
+>
+> **⚠️ 学习用途声明**：以下涉及自动化、爬虫、安全与逆向学习类项目，仅用于授权环境下的技术学习与安全研究，请遵守法律法规及目标平台条款。
 
 ### 🤖 大模型与 AI Agent 应用 (LLM & Agent)
 
 - **[all-in-rag](https://github.com/dingtong8/all-in-rag)** `[Private]` `Python` `RAG`：全链路 RAG 技术实战，围绕 All-in-RAG 教程完成文档解析、Embedding 检索与知识库问答链路。
 - **[TimeTraceAgent](https://github.com/dingtong8/TimeTraceAgent)** `[Private]` `Python` `LangGraph`：记录生活、分析轨迹的生产级 AI Agent；LangGraph + deepagents 架构，Supervisor 路由 + record / retrieve / analyze / research / chat 子 Agent，支持写日记、记账、运动记录与月度研报。
 - **[integrated_qa_system](https://github.com/dingtong8/integrated_qa_system)** `[Private]` `Python` `RAG`：集成式智能问答系统，封装 MySQL / Redis / BM25 检索模块，通过统一接口对外提供问答能力。
-- **[agentic-rl-lab](https://github.com/dingtong8/agentic-rl-lab)** `[Private]` `Python` `RL`：LLM / Agent 强化学习复现实验集，拆解并复现 GRPO、DAPO、GSPO、Search-R1、ReTool、ToolRL、ALFWorld 等算法，附实验手册与 SwanLab 训练记录。
+- **[agentic-rl-lab](https://github.com/dingtong8/agentic-rl-lab)** `[Private]` `Python` `RL`：LLM / Agent 强化学习复现实验集，结合 PyTRIO 进行实验组织与管理，使用 SwanLab 进行训练记录、指标追踪与实验可视化；拆解并复现 GRPO、DAPO、GSPO、Search-R1、ReTool、ToolRL、ALFWorld 等算法，附实验手册。
 - **[Open-agent-world](https://github.com/dingtong8/Open-agent-world)** `[Public]` `文档` `three.js`：开源 AI 原生 3D Agent 世界项目说明（线上黑客松参赛作品 v0.1）：three.js + VRM 角色、Pi Agent Runtime、SGLang 本地推理，支持工具调用与 3D 世界交互；本仓库当前仅包含 README 文档。
-- **[SmartMedicalConsultation](https://github.com/dingtong8/SmartMedicalConsultation)** `[Private]` `Python` `LangChain`：智慧问诊 Agent 系统，基于医疗知识图谱提供症状分诊与医学咨询；包含 LangChain 工具调用、医疗数据爬虫、PRD/TDD 文档与 Docker Compose 环境（仅供健康咨询与就医指导，不替代专业诊疗）。
+- **[SmartMedicalConsultation](https://github.com/dingtong8/SmartMedicalConsultation)** `[Private]` `Python` `LangChain`：智慧问诊 Agent 系统，基于医疗知识图谱提供症状分诊与医学咨询；包含 LangChain 工具调用、公开/脱敏医疗知识资料整理、PRD/TDD 文档与 Docker Compose 环境（仅供健康咨询与就医指导，不替代专业诊疗）。
 - **[What-to-eat-today](https://github.com/dingtong8/What-to-eat-today)** `[Private]` `Python` `GraphRAG`：AI 美食推荐助手，基于图 RAG + 向量检索推荐个性化菜品与分步烹饪指导（all-in-rag 教程实战案例），支持 Docker 一键启动与响应式界面。
 - **[LLMOps](https://github.com/dingtong8/LLMOps)** `[Private]` `Python` `Kubernetes`：LLMOps + OpenClaw 对 K8s 的智能管理探索。
 
@@ -119,12 +130,12 @@
 ### 🧠 自然语言处理与深度学习 (NLP & Deep Learning)
 
 - **[PreTrainLanguageModelImplementationAndApplication](https://github.com/dingtong8/PreTrainLanguageModelImplementationAndApplication)** `[Private]` `Python` `BERT`：预训练语言模型实现与应用，基于 transformers 将 BERT 适配到 DocRED 文档级关系抽取任务，涵盖数据处理与模型搭建。
-- **[JudicialReadingComprehension](https://github.com/dingtong8/JudicialReadingComprehension)** `[Private]` `Python` `NLP`：司法阅读理解，面向民事 / 刑事 / 行政裁判文书的多步推理问答（约 5,100 个问答对，HotpotQA 评测方式）。
+- **[JudicialReadingComprehension](https://github.com/dingtong8/JudicialReadingComprehension)** `[Private]` `Python` `NLP`：司法阅读理解，面向民事 / 刑事 / 行政裁判文书的多步推理问答（基于公开 / 脱敏学习语料，HotpotQA 评测方式）。
 - **[seq2seq](https://github.com/dingtong8/seq2seq)** `[Private]` `Python` `NMT`：基于 NIST 中英数据的 Seq2Seq 神经机器翻译实践，实现编码器-解码器训练流程。
 - **[Word2VecTransE](https://github.com/dingtong8/Word2VecTransE)** `[Private]` `Python` `Embedding`：基于 Text8 实现 Word2Vec、基于 Wikidata 实现 TransE 知识表示学习。
 - **[ThisSentimentAnalysis](https://github.com/dingtong8/ThisSentimentAnalysis)** `[Private]` `Python` `NLP`：影评文本（Rotten Tomato）情感分析，实现特征提取器、线性分类器与梯度下降。
 - **[Covid19SocialAnalysis](https://github.com/dingtong8/Covid19SocialAnalysis)** `[Private]` `Python` `NLP`：新冠疫情新闻、谣言与法律文书的社会计算分析，综合运用情感分析、信息抽取与阅读理解。
-- **[TMFCode](https://github.com/dingtong8/TMFCode)** `[Private]` `Python` `NLP`：中文新闻文本分类（10 类）多阶段工程，数据预处理（18 万训练样本）与随机森林基线规划。
+- **[TMFCode](https://github.com/dingtong8/TMFCode)** `[Private]` `Python` `NLP`：中文新闻文本分类（10 类）多阶段工程，包含数据预处理与随机森林基线规划。
 - **[SpamDetection](https://github.com/dingtong8/SpamDetection)** `[Private]` `Jupyter` `ML`：基于朴素贝叶斯的垃圾邮件识别。
 
 <details>
@@ -137,19 +148,19 @@
 
 ### 👁️ 计算机视觉与传统机器学习 (CV & Machine Learning)
 
-- **[DidiChuxingTrafficSceneObjectDetection](https://github.com/dingtong8/DidiChuxingTrafficSceneObjectDetection)** `[Private]` `Python` `目标检测`：滴滴出行 D2-City 交通场景目标检测（12 个类别，MS-COCO 标注格式，mAP 评估，深度学习训练营案例 5）。
+- **[traffic-scene-object-detection](https://github.com/dingtong8/traffic-scene-object-detection)** `[Private]` `Python` `目标检测`：基于 D2-City 公开交通场景数据集的交通目标检测（12 个类别，MS-COCO 标注格式，mAP 评估）。
 - **[BrainMRIImageSegmentation](https://github.com/dingtong8/BrainMRIImageSegmentation)** `[Private]` `Python` `语义分割`：Kaggle 脑部 MRI 病变区域分割，包含 Dice Loss、训练 / 推理与指标可视化脚本。
 - **[ImgNaturalLanguageDescriptionGeneration](https://github.com/dingtong8/ImgNaturalLanguageDescriptionGeneration)** `[Private]` `Python` `Captioning`：图像自然语言描述生成，基于 Flickr8k 的 Encoder-Decoder 结构（CNN / ViT + RNN，BLEU 评估，训练营案例 6）。
 - **[ImageSuper-Resolution](https://github.com/dingtong8/ImageSuper-Resolution)** `[Private]` `Python` `SRGAN`：基于 SRGAN 的 4 倍图像超分辨，DIV2K 训练，Set5 / Set14 / B100 / Urban100 测试（训练营案例 7）。
 - **[LicensePlateRecognition-KNN](https://github.com/dingtong8/LicensePlateRecognition-KNN)** `[Private]` `Python` `KNN`：基于 K-近邻的车牌号识别，包含 K 值对验证集准确率影响的分析。
-- **[DeepLearningSlideCaptcha](https://github.com/dingtong8/DeepLearningSlideCaptcha)** `[Private]` `Python` `YOLOv3`：计算机视觉目标检测学习项目，基于 YOLOv3 完成小样本标注与训练流程练习，仅用于算法学习与学术交流。
-- **[AmazonUserReviewQualityPrediction](https://github.com/dingtong8/AmazonUserReviewQualityPrediction)** `[Private]` `Jupyter` `Ensemble`：基于集成学习的 Amazon 用户评论质量预测。
-- **[PredictionChurnMobileGameUsers](https://github.com/dingtong8/PredictionChurnMobileGameUsers)** `[Private]` `Python` `ML`：某闯关手游用户流失预测，基于真实游玩日志与关卡特征构建二分类模型，AUC 评估。
+- **[cv-small-sample-detection-lab](https://github.com/dingtong8/cv-small-sample-detection-lab)** `[Private]` `Python` `目标检测`：基于目标检测的小样本标注与训练流程学习，仅用于计算机视觉算法学习与学术交流。
+- **[AmazonUserReviewQualityPrediction](https://github.com/dingtong8/AmazonUserReviewQualityPrediction)** `[Private]` `Jupyter` `Ensemble`：基于公开评论数据集的学习实践，使用集成学习进行用户评论质量预测。
+- **[PredictionChurnMobileGameUsers](https://github.com/dingtong8/PredictionChurnMobileGameUsers)** `[Private]` `Python` `ML`：某闯关手游用户流失预测，基于模拟 / 脱敏游玩日志与关卡特征构建二分类模型，AUC 评估。
 
 <details>
 <summary><b>展开查看其余 7 个 CV / 机器学习项目</b></summary>
 
-- **[DeepLearningBusTag](https://github.com/dingtong8/DeepLearningBusTag)** `[Private]` `Python` `爬虫+ML`：基于机器学习与异步爬虫框架 aspider 的车牌自动推荐系统学习项目（Bustag）：定时抓取最新车牌信息，人工打标后训练模型预测是否喜欢，自动过滤不喜欢的车牌。
+- **[plate-preference-ml-demo](https://github.com/dingtong8/plate-preference-ml-demo)** `[Private]` `Python` `自动化+ML`：基于异步采集与人工标注的车牌偏好二分类学习项目，仅用于机器学习实践。
 - **[lol](https://github.com/dingtong8/lol)** `[Private]` `HTML` `Decision Tree`：基于决策树的英雄联盟游戏胜负预测。
 - **[ComprehensiveScoreOfUniversity](https://github.com/dingtong8/ComprehensiveScoreOfUniversity)** `[Private]` `Jupyter` `Regression`：基于回归分析的大学综合得分预测。
 - **[TensorflowMNIST](https://github.com/dingtong8/TensorflowMNIST)** `[Private]` `JavaScript` `TensorFlow`：MNIST 手写数字识别。
@@ -161,12 +172,12 @@
 
 ### ⚙️ 后端架构、数据库与全栈开发 (Backend & Full-Stack)
 
-- **[LuffyCity](https://github.com/dingtong8/LuffyCity)** `[Private]` `Python` `Django`：路飞学城在线教育平台（学习项目），Python + Django + DRF + Vue，集成支付宝支付。
-- **[luffyapi](https://github.com/dingtong8/luffyapi)** `[Private]` `Python` `Django`：路飞学城后端 API 服务，包含 Celery 定时任务与 uwsgi 部署配置。
-- **[lufei_pc](https://github.com/dingtong8/lufei_pc)** `[Private]` `Vue`：路飞学城 PC 前端项目（Vue.js）。
+- **[LuffyCity](https://github.com/dingtong8/LuffyCity)** `[Private]` `Python` `Django`：路飞学城在线教育平台学习实践（仅学习实践，与官方无关），Python + Django + DRF + Vue，集成支付宝支付。
+- **[luffyapi](https://github.com/dingtong8/luffyapi)** `[Private]` `Python` `Django`：路飞学城后端 API 学习实践（仅学习实践，与官方无关），包含 Celery 定时任务与 uwsgi 部署配置。
+- **[lufei_pc](https://github.com/dingtong8/lufei_pc)** `[Private]` `Vue`：路飞学城 PC 前端学习实践（Vue.js，仅学习实践，与官方无关）。
 - **[16-Tornado-mahjong](https://github.com/dingtong8/16-Tornado-mahjong)** `[Private]` `HTML` `Tornado`：基于 Tornado 异步框架开发的高性能多人在线麻将游戏。
 - **[CRM-Manage](https://github.com/dingtong8/CRM-Manage)** `[Private]` `Python` `Django`：Django 企业级数据管理系统，包含可拆卸 RBAC 权限组件与 Stark 路由组件，MySQL + jQuery / Bootstrap。
-- **[RSYZ](https://github.com/dingtong8/RSYZ)** `[Private]` `Python` `Django`：游戏攻略网全栈线上项目，涵盖论坛、资料上传与天赋模拟，Django + MySQL + Redis + Nginx + 阿里云 OSS。
+- **[RSYZ](https://github.com/dingtong8/RSYZ)** `[Private]` `Python` `Django`：游戏攻略类全栈练习项目，涵盖论坛、资料上传与天赋模拟，Django + MySQL + Redis + Nginx + 阿里云 OSS。
 - **[flask_news](https://github.com/dingtong8/flask_news)** `[Private]` `Python` `Flask`：Flask 操作 Redis / MySQL / MongoDB 三大主流数据库的新闻实战案例。
 - **[04-Concurrent-Asynchronous-celery](https://github.com/dingtong8/04-Concurrent-Asynchronous-celery)** `[Private]` `Python` `Celery`：并发异步关键技术 Celery 学习实践。
 - **[05-Python-asyncio-High-performance](https://github.com/dingtong8/05-Python-asyncio-High-performance)** `[Private]` `Python` `Asyncio`：Python asyncio 高性能异步编程实践。
@@ -176,7 +187,7 @@
 
 - **[10-Flask-Web](https://github.com/dingtong8/10-Flask-Web)** `[Private]` `Python` `Flask`：14 天搞定 Flask + Web 框架开发实战。
 - **[09-2022DRF](https://github.com/dingtong8/09-2022DRF)** `[Private]` `[空仓库]`：空仓库，仅保留描述“2022 DRF 框架精讲课件”。
-- **[12-Lufixuecheng-Online-Education-Platform](https://github.com/dingtong8/12-Lufixuecheng-Online-Education-Platform)** `[Private]` `[空仓库]`：空仓库，仅保留描述“路飞学城在线教育平台”。
+- **[12-Lufixuecheng-Online-Education-Platform](https://github.com/dingtong8/12-Lufixuecheng-Online-Education-Platform)** `[Private]` `[空仓库]`：空仓库，仅保留描述“路飞学城在线教育平台”（仅学习实践，与官方无关）。
 - **[06-MySQL-From-beginner-to-advanced](https://github.com/dingtong8/06-MySQL-From-beginner-to-advanced)** `[Private]` `Python` `MySQL`：MySQL 数据库从入门至进阶。
 - **[14-MySQL-Comprehensive-optimization](https://github.com/dingtong8/14-MySQL-Comprehensive-optimization)** `[Private]` `MySQL`：MySQL 全面优化。
 - **[07-redis](https://github.com/dingtong8/07-redis)** `[Private]` `Python` `Redis`：Redis 由浅入深基础课程。
@@ -190,25 +201,25 @@
 
 </details>
 
-### 🔧 运维、爬虫与自动化工具 (DevOps, Spider & Tools)
+### 🔧 运维、自动化与工具 (DevOps, Automation & Tools)
 
-- **[Python3-Spider](https://github.com/dingtong8/Python3-Spider)** `[Private]` `Python` `Spider`：Python3 爬虫学习合集，覆盖页面请求、数据解析、动态加载与常见采集工具实践等几十个案例，仅用于技术学习。
-- **[net-security](https://github.com/dingtong8/net-security)** `[Private]` `Python` `Security`：网络安全学习资料库，整理安全评估报告模板、安全基线检查表与防护实践笔记，仅用于授权范围内的安全学习与防护参考。
+- **[python-web-automation-lab](https://github.com/dingtong8/python-web-automation-lab)** `[Private]` `Python` `Automation`：Python 网络请求、数据解析与自动化采集基础学习（遵守 robots 协议与目标站点条款，仅用于技术学习）。
+- **[security-baseline-notes](https://github.com/dingtong8/security-baseline-notes)** `[Private]` `Python` `Security`：网络与系统安全基线、安全评估报告模板与防护实践学习笔记（仅限授权环境）。
 - **[CKA](https://github.com/dingtong8/CKA)** `[Private]` `Python` `Kubernetes`：Kubernetes CKA 认证备考笔记与实操资料，包含镜像站、刷题顺序与模块资料。
-- **[qiheng-env-v1.0-windows-intel-mac](https://github.com/dingtong8/qiheng-env-v1.0-windows-intel-mac)** `[Private]` `TypeScript` `Docker` `FDE`：FDE（Forward Deployed Engineer）概念验证环境与交付模板学习项目，基于本地 Docker 环境与 TypeScript 校验脚本，练习业务诊断、数据核查与方案交付。
+- **[fde-poc-env-template](https://github.com/dingtong8/fde-poc-env-template)** `[Private]` `TypeScript` `Docker` `FDE`：FDE 概念验证环境与交付模板学习项目，基于本地 Docker 环境与 TypeScript 校验脚本，练习业务诊断、数据核查与方案交付。
 - **[ansible-roles](https://github.com/dingtong8/ansible-roles)** `[Public]` `HTML` `Ansible`：Ansible roles 使用方法与角色整理（来源 lework，含 CentOS 环境示例）。
 - **[openfalcon-plugin](https://github.com/dingtong8/openfalcon-plugin)** `[Public]` `Python` `Open-Falcon`：Open-Falcon 常用监控插件与采集脚本集合。
-- **[SMSBoom](https://github.com/dingtong8/SMSBoom)** `[Private]` `Python` `Flask`：多线程 / 异步请求与 Flask 管理界面的学习型练手项目，仅用于技术学习与本地测试，禁止用于任何未授权场景。
+- **[concurrency-task-queue-lab](https://github.com/dingtong8/concurrency-task-queue-lab)** `[Private]` `Python` `Flask`：高并发任务队列与接口限流学习示例（仅限授权 / 本地测试）。
 - **[dtwechat](https://github.com/dingtong8/dtwechat)** `[Public]` `Python`：微信公众号开发学习。
 
 <details>
-<summary><b>展开查看其余 9 个工具 / 爬虫 / 资料仓库</b></summary>
+<summary><b>展开查看其余 9 个工具 / 自动化 / 资料仓库</b></summary>
 
-- **[Amazon](https://github.com/dingtong8/Amazon)** `[Public]` `Python` `Spider`：Python 爬虫练习。
-- **[selenium2-book-code](https://github.com/dingtong8/selenium2-book-code)** `[Private]` `Python` `Selenium`：Selenium 自动化测试（Selenium 2 书籍代码）。
-- **[selenium3-book-code](https://github.com/dingtong8/selenium3-book-code)** `[Private]` `Python` `Selenium`：Selenium 自动化测试（Selenium 3 书籍代码）。
-- **[DBTools](https://github.com/dingtong8/DBTools)** `[Private]` `Python`：数据库操作工具。
-- **[PicturTools](https://github.com/dingtong8/PicturTools)** `[Private]` `Python`：图片操作工具。
+- **[python-web-parsing-basics](https://github.com/dingtong8/python-web-parsing-basics)** `[Public]` `Python` `Networking`：Python 网络请求与数据解析基础练习（遵守 robots 协议与目标站点条款）。
+- **[selenium2-book-code](https://github.com/dingtong8/selenium2-book-code)** `[Private]` `Python` `Selenium`：Web 自动化测试工具练习笔记（Selenium 2 基础）。
+- **[selenium3-book-code](https://github.com/dingtong8/selenium3-book-code)** `[Private]` `Python` `Selenium`：Web 自动化测试工具练习笔记（Selenium 3 基础）。
+- **[DBTools](https://github.com/dingtong8/DBTools)** `[Private]` `Python`：数据库操作工具练习（仅限本地 / 授权环境）。
+- **[PicturTools](https://github.com/dingtong8/PicturTools)** `[Private]` `Python`：图片操作与处理工具练习。
 - **[screen](https://github.com/dingtong8/screen)** `[Private]` `[空仓库]`：空仓库，仅保留描述“自动打开 URL 并 F11”。
 - **[dingtong8](https://github.com/dingtong8/dingtong8)** `[Public]` `Markdown`：GitHub 个人主页仓库，即本 README 所在仓库。
 - **[web-warehouse](https://github.com/dingtong8/web-warehouse)** `[Public]` `[Fork]`：Web 知识体系与面试题汇总仓库（Fork）。
@@ -218,29 +229,48 @@
 
 ### 📂 学习资料与综合沉淀 (Learning Materials & Other)
 
-- **[GreatAchievementWhaleBalance](https://github.com/dingtong8/GreatAchievementWhaleBalance)** `[Private]` `资料`：财税与股权学习资料库，收录企业股权架构设计、经营分析、财务 BP、研发费用管控等课程课件与学习资料。
+- **[finance-equity-study-notes](https://github.com/dingtong8/finance-equity-study-notes)** `[Private]` `资料`：财税与股权学习资料库，收录企业股权架构设计、经营分析、财务 BP、研发费用管控等主题的学习笔记与资料整理。
 - **[AlgorithmBootcamp](https://github.com/dingtong8/AlgorithmBootcamp)** `[Private]` `Python`：算法训练营作业与基础算法练习。
 
 ---
 
 ## 📚 知识图谱与学习笔记 (Knowledge Graph)
 
-> **📌 注**：以下为本人利用 CherryTree 持续构建的本地化知识体系（习惯性的本地记录）。涵盖底层 IT 架构、AI 落地实战与垂直行业 Know-how，这也是我能够快速将大模型技术与复杂业务场景结合的核心底气。（内容来自公开渠道与所购学习平台，项目来自公开或学习平台）
+> **📌 注**：以下为本人使用 CherryTree 持续手敲、原创整理的个人知识体系，涵盖底层 IT 架构、AI 落地实践与垂直行业 Know-how。内容以公开资料、脱敏学习语料与个人实践笔记为主，仅用于个人学习与技术沉淀。
+
+### 🧩 手敲笔记核心技术栈
+
+> **✍️ 本人持续手敲、原创沉淀**：以下主题均由本人在 CherryTree 中逐条整理，对应下方 14 张笔记截图。
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Hand--Written-Notes-4F46E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Original-Notes-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CherryTree-Knowledge%20Base-10B981?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topics-14-6366F1?style=for-the-badge" />
+</p>
+
+- **🛡 安全体系**：服务安全、网络安全、入侵检测、CentOS 7 安全、Fail2ban、Firewall、Iptables、Ip6tables、OPNSense 企业级防火墙、系统漏洞安全、WEB 安全、移动端安全、数据安全、安全扫描服务、安全认证（仅限授权环境学习与防护实践）。
+- **📦 容器与云原生**：Docker、Docker tool、Harbor 镜像仓库部署、Podman、Kubernetes。
+- **📋 研发与项目管理**：敏捷开发、猪齿鱼 Choerodon、PingCode、瀑布式开发、项目管理与基础运维。
+- **🐧 系统与数据库**：Linux 基础 / 权限 / 进程管理、MySQL / Redis / MongoDB 权限与优化、Git、HA/LB/HPC 集群、系统调优与全链路压测、ELK / Prometheus + Grafana / Zabbix / Open-Falcon 监控、阿里云全链路监控与大数据。
+- **🌐 研发与 Web**：前后端开发基础、HTML / CSS、SEO / SEM、Nginx、系统工具与自动化脚本。
+- **📄 垂直领域**：法律文本处理、商业数据分析、企业财税与业财一体化、企业管理、医疗健康与股权激励。
 
 ### 🔬 垂直领域 AI 落地与行业知识
 
-作为大模型工程师，我不仅懂算法，更懂业务数据的价值：
+作为大模型工程师，我不仅懂算法，更懂业务场景中的数据价值：
 
-* **法律 AI 语料库**：整理 500 份诉讼文书、70 种各类合同合集及《签约全链条 100 项高危风险清单》，用于探索大模型在法律文档解析、合同起草与风险审查中的应用。
-* **财务与业财一体化**：深入研究用友、金蝶、招行 CBS、大成衡财税体系及股权架构设计，沉淀企业研发费管控、业财合规等业务知识，为构建业财 RAG 系统提供高质量语料。
-* **企业信息化与管理**：熟悉蓝凌 OA、B2B 销售框架、阿米巴经营及商业数据分析，拥有从技术到商业落地的全局视角。
+* **法律文本处理**：整理公开 / 脱敏的法律文本学习语料与合同文本处理笔记，用于探索大模型在法律文档解析、合同起草与风险审查中的应用。
+* **财务与业财一体化**：学习企业财务、业财一体化及股权架构设计的通用业务知识，沉淀研发费用管控、业财合规等方向的学习笔记，为构建业财 RAG 系统积累学习语料。
+* **企业信息化与管理**：了解企业信息化、B2B 销售流程、阿米巴经营及商业数据分析等通识知识，拥有从技术到商业落地的全局视角。
 
 ### ⚙️ 底层架构与 AI Infra 沉淀
 
 扎实的底层工程能力是大模型高效部署与推理（AI Infra）的保障：
 
 * **系统底座与性能调优**：深入 Linux 内核参数调优、网络协议栈；深入 MySQL 全面优化、Redis 高可用及 MongoDB 等。
-* **高可用架构与云原生**：基于 HA/LB/HPC 集群架构设计；精通 K8s (CKA)、Docker、Ansible 自动化部署体系。
+* **高可用架构与云原生**：基于 HA/LB/HPC 集群架构设计；熟悉 K8s (CKA)、Docker、Ansible 自动化部署体系。
+* **强化学习与实验管理**：结合 PyTRIO 进行 Agent / RL 实验组织与管理，使用 SwanLab 进行训练记录、指标追踪与实验可视化实践。
 * **可观测性与安全防护**：基于 ELK、Prometheus + Grafana、Zabbix 构建全链路监控方案；涵盖服务安全、安全评估及企业防火墙部署。
 
 ### 🖼️ 知识图谱与笔记全景 (14 张核心截图展示)
@@ -259,8 +289,8 @@
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/03_db_web.png" width="100%" alt="MySQL 安全与 Web 服务权限" /><br/>
-        <b>MySQL 安全与 Web 服务权限</b>
+        <img src="./assets/notes/03_db_web.png" width="100%" alt="MySQL 8 用户权限与角色管理" /><br/>
+        <b>MySQL 8 用户权限与角色管理</b>
       </td>
       <td align="center" width="50%">
         <img src="./assets/notes/04_monitor_bigdata.png" width="100%" alt="阿里云全链路监控与大数据架构" /><br/>
@@ -269,8 +299,8 @@
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/05_git_cluster.png" width="100%" alt="Git 版本控制与 HA/LB/HPC 集群" /><br/>
-        <b>Git 版本控制与 HA/LB/HPC 集群</b>
+        <img src="./assets/notes/05_git_cluster.png" width="100%" alt="Git 工具与 HA/LB/HPC 集群架构" /><br/>
+        <b>Git 工具与 HA/LB/HPC 集群架构</b>
       </td>
       <td align="center" width="50%">
         <img src="./assets/notes/06_tuning_stress_test_security.png" width="100%" alt="系统调优、全链路压测与安全防护" /><br/>
@@ -279,8 +309,8 @@
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/07_container_development_mode.png" width="100%" alt="容器化开发模式与 DevOps 自动化" /><br/>
-        <b>容器化开发模式与 DevOps 自动化</b>
+        <img src="./assets/notes/07_container_development_mode.png" width="100%" alt="安全体系、容器云原生与研发项目管理" /><br/>
+        <b>安全体系、容器云原生与研发项目管理</b>
       </td>
       <td align="center" width="50%">
         <img src="./assets/notes/08_pm_base_ops.png" width="100%" alt="项目管理与基础运维体系沉淀" /><br/>
@@ -289,8 +319,8 @@
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/09_finance_1.png" width="100%" alt="业财一体化与企业财务系统" /><br/>
-        <b>业财一体化与企业财务系统</b>
+        <img src="./assets/notes/09_finance_1.png" width="100%" alt="企业财务与股权架构学习笔记" /><br/>
+        <b>企业财务与股权架构学习笔记</b>
       </td>
       <td align="center" width="50%">
         <img src="./assets/notes/10_system_tools.png" width="100%" alt="系统工具、自动化脚本与桌面运维" /><br/>
@@ -303,18 +333,18 @@
         <b>前后端开发基础与 SEO 网络技术</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/12_legal_affairs_data_analysis.png" width="100%" alt="法务 AI 语料库与商业数据分析" /><br/>
-        <b>法务 AI 语料库与商业数据分析</b>
+        <img src="./assets/notes/12_legal_affairs_data_analysis.png" width="100%" alt="法律文本处理与商业数据分析" /><br/>
+        <b>法律文本处理与商业数据分析</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./assets/notes/13_manage_medicine_equity.png" width="100%" alt="企业管理、医疗信息化与股权架构" /><br/>
-        <b>企业管理、医疗信息化与股权架构</b>
+        <img src="./assets/notes/13_manage_medicine_equity.png" width="100%" alt="企业管理、医疗健康与股权激励" /><br/>
+        <b>企业管理、医疗健康与股权激励</b>
       </td>
       <td align="center" width="50%">
-        <img src="./assets/notes/14_finance_2.png" width="100%" alt="企业财税规划与股权实战进阶" /><br/>
-        <b>企业财税规划与股权实战进阶</b>
+        <img src="./assets/notes/14_finance_2.png" width="100%" alt="财务分析、财税规划与股权实战" /><br/>
+        <b>财务分析、财税规划与股权实战</b>
       </td>
     </tr>
   </table>
@@ -324,7 +354,7 @@
 
 ## 🏅 认证与荣誉墙 (Certifications)
 
-> 持续学习，保持热爱。以下为全部认证、结业证书与荣誉记录，共 **25** 项。
+> 持续学习，保持热爱。以下为全部认证、结业证书与荣誉记录，共 **22** 项。
 
 <div align="center">
   <table border="0" cellspacing="8" cellpadding="6">
@@ -354,9 +384,7 @@
         <img src="./assets/certs/05_datawhale_raccoon_work_2027_opc.png" width="300" alt="2027 Datawhale AI 冬令营 OPC 产品创新赛结营证书" /><br/>
         <b>2027 Datawhale AI 冬令营 · OPC 产品创新赛</b><br/>Datawhale × 商汤小浣熊 · 结营证书
       </td>
-      <td align="center" width="33%">
-        &nbsp;
-      </td>
+      <td align="center" width="33%">&nbsp;</td>
     </tr>
     <tr>
       <td colspan="3" align="center"><b>☁️ 云原生 / Linux / FDE</b></td>
@@ -452,23 +480,7 @@
         <img src="./assets/certs/22_ai_everyone_skills_winter_camp_phase_1.png" width="300" alt="AI 全民出道赛冬令营 1 期纪念奖章" /><br/>
         <b>AI 全民出道赛 · 冬令营 1 期</b><br/>Datawhale · 48H 破壁人纪念奖章
       </td>
-      <td align="center" width="33%">
-        <img src="./assets/certs/23_dy_club.jpg" width="300" alt="镝数俱乐部交流合影" /><br/>
-        <b>镝数俱乐部交流活动</b><br/>镝数聚 · 镝数图表
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <img src="./assets/certs/24_red_wh_open_day.jpg" width="300" alt="小红书武汉研发中心 Open Day 合影" /><br/>
-        <b>小红书武汉研发中心 Open Day</b><br/>小红书
-      </td>
-      <td align="center" width="33%">
-        <img src="./assets/certs/25_international_fashion_city.jpg" width="300" alt="红棉国际时装周观秀留念" /><br/>
-        <b>红棉国际时装周 · 观秀留念</b><br/>HONG MIAN FASHION WEEK
-      </td>
-      <td align="center" width="33%">
-        &nbsp;
-      </td>
+      <td align="center" width="33%">&nbsp;</td>
     </tr>
   </table>
 </div>
