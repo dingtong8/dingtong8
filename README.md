@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0EA5E9,100:10B981&height=180&section=header&text=Ding%20Tong&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Python%20%26%20LLM%20Engineer%20%7C%20NLP%20%26%20Deep%20Learning&descAlignY=62&descSize=18" width="100%" alt="Ding Tong banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0EA5E9,100:10B981&height=180&section=header&text=Ding%20Tong&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%" alt="Ding Tong banner" />
 </p>
 
 <h1 align="center">Hi there, I'm Ding Tong 👋</h1>
